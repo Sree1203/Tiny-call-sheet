@@ -22,3 +22,5 @@ A simple call sheet application built with HTML, CSS and JavaScript.
 - Multiple cast members per scene
 - Export as PDF
 - Multiple shooting locations
+
+  Project for film call sheet assignment.
