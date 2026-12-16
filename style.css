@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color:#DEFFCF;
+}
+
+.container{
+    width: 80%;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button{
+    background: #51C91E;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 10px;
+    
+}
+
+#sceneList div{
+    background: #B7ED9F;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.scene-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn{
+    background: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.sheet-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#clearAllBtn{
+    background: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+}

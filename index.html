@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiny Call Sheet</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Tiny Call Sheet</h1>
+
+        <label>Shoot Date</label>
+        <input type="date" id="shootDate">
+
+        <label>Location</label>
+        <input type="text" id="location">
+
+        <label>General Call Time</label>
+        <input type="time" id="generalCallTime">
+
+        <h2>Add Scene</h2>
+
+        <label>Scene Number</label>
+        <input type="text" id="sceneNumber">
+
+        <label>Description</label>
+        <input type="text" id="sceneDescription">
+
+        <label>Scene Time</label>
+        <input type="time" id="sceneTime">
+
+        <h2>Add Cast Member</h2>
+
+        <label>Name</label>
+        <input type="text" id="castName">
+
+        <label>Character</label>
+        <input type="text" id="characterName">
+
+        <label>Call Time</label>
+        <input type="time" id="castCallTime">
+
+        <button id="addSceneBtn">
+            Add Scene
+        </button>
+
+        <button id="clearAllBtn">
+            Clear All
+        </button>
+
+        <div id="sceneList">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
